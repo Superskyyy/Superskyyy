@@ -44,10 +44,10 @@ Upcoming new tools available to the SkyWalking community:
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#4103](https://github.com/Nuitka/Nuitka/pull/4103) in [Nuitka/Nuitka](https://github.com/Nuitka/Nuitka)
-2. 💪 Opened PR [#4103](https://github.com/Nuitka/Nuitka/pull/4103) in [Nuitka/Nuitka](https://github.com/Nuitka/Nuitka)
-3. ❗ Opened issue [#3](https://github.com/datacurve-ai/deep-swe/issues/3) in [datacurve-ai/deep-swe](https://github.com/datacurve-ai/deep-swe)
-4. 🗣 Commented on [#18378](https://github.com/sgl-project/sglang/issues/18378#issuecomment-4079580548) in [sgl-project/sglang](https://github.com/sgl-project/sglang)
+1. 🎉 Merged PR [#18](https://github.com/PGCodeLLM/harbor/pull/18) in [PGCodeLLM/harbor](https://github.com/PGCodeLLM/harbor)
+2. 💪 Opened PR [#18](https://github.com/PGCodeLLM/harbor/pull/18) in [PGCodeLLM/harbor](https://github.com/PGCodeLLM/harbor)
+3. ❌ Closed PR [#4103](https://github.com/Nuitka/Nuitka/pull/4103) in [Nuitka/Nuitka](https://github.com/Nuitka/Nuitka)
+4. 💪 Opened PR [#4103](https://github.com/Nuitka/Nuitka/pull/4103) in [Nuitka/Nuitka](https://github.com/Nuitka/Nuitka)
 5. 💪 Opened PR [#437](https://github.com/rllm-org/rllm/pull/437) in [rllm-org/rllm](https://github.com/rllm-org/rllm)
 <!--END_SECTION:activity-->
 
